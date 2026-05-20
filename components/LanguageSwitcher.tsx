@@ -1,5 +1,6 @@
 import React from 'react';
 import { useLocalization } from '../context/LocalizationContext';
+import type { Language } from '../context/LocalizationContext';
 import { UKFlag, CzechFlag, SpainFlag, PolishFlag, CroatianFlag, UkrainianFlag, ChinaFlag } from './flags';
 
 const languages = [
@@ -30,7 +31,7 @@ const LanguageSwitcher: React.FC<LanguageSwitcherProps> = ({ className }) => {
                 <SelectedFlag className="w-5 h-5 rounded-sm ml-3 pointer-events-none" />
                 <select
                     value={language}
-                    onChange={(e) => setLanguage(e.target.value as 'en' | 'cs' | 'es' | 'pl' | 'hr' | 'uk' | 'zh')}
+                    onChange={(e) => setLanguage(e.target.value as Language)}
                     className="pl-2 pr-8 py-1.5 text-sm font-semibold rounded-md transition-colors bg-transparent text-brand-text-primary focus:outline-none appearance-none cursor-pointer"
                     aria-label="Select language"
                 >

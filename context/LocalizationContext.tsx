@@ -7,7 +7,7 @@ import { hr } from '../locales/hr';
 import { uk } from '../locales/uk';
 import { zh } from '../locales/zh';
 
-type Language = 'en' | 'cs' | 'es' | 'pl' | 'hr' | 'uk' | 'zh';
+export type Language = 'en' | 'cs' | 'es' | 'pl' | 'hr' | 'uk' | 'zh';
 
 interface LocalizationContextType {
   language: Language;
