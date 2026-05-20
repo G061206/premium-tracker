@@ -5,8 +5,9 @@ import { es } from '../locales/es';
 import { pl } from '../locales/pl';
 import { hr } from '../locales/hr';
 import { uk } from '../locales/uk';
+import { zh } from '../locales/zh';
 
-type Language = 'en' | 'cs' | 'es' | 'pl' | 'hr' | 'uk';
+type Language = 'en' | 'cs' | 'es' | 'pl' | 'hr' | 'uk' | 'zh';
 
 interface LocalizationContextType {
   language: Language;
@@ -17,7 +18,7 @@ interface LocalizationContextType {
 
 const LocalizationContext = createContext<LocalizationContextType | undefined>(undefined);
 
-const translations = { en, cs, es, pl, hr, uk };
+const translations = { en, cs, es, pl, hr, uk, zh };
 
 const getInitialLanguage = (): Language => {
     try {
@@ -50,6 +51,7 @@ export const LocalizationProvider: React.FC<{ children: ReactNode }> = ({ childr
         case 'pl': return 'pl-PL';
         case 'hr': return 'hr-HR';
         case 'uk': return 'uk-UA';
+        case 'zh': return 'zh-CN';
         default: return 'en-US';
     }
   }, [language]);

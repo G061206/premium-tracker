@@ -95,3 +95,14 @@ export const UkrainianFlag = (props: React.SVGProps<SVGSVGElement>) => (
         <path fill="#FFD700" d="M0 1h3v1H0z"/>
     </svg>
 );
+
+export const ChinaFlag = (props: React.SVGProps<SVGSVGElement>) => (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20" {...props}>
+        <path fill="#DE2910" d="M0 0h30v20H0z"/>
+        <path fill="#FFDE00" d="m5 3 0.73 2.24h2.35L6.18 6.62l0.72 2.24L5 7.48 3.1 8.86l0.72-2.24-1.9-1.38h2.35z"/>
+        <path fill="#FFDE00" d="m11.2 2.4 0.25 0.78h0.82l-0.66 0.48 0.25 0.78-0.66-0.48-0.66 0.48 0.25-0.78-0.66-0.48h0.82z"/>
+        <path fill="#FFDE00" d="m13 5.2 0.25 0.78h0.82l-0.66 0.48 0.25 0.78L13 6.76l-0.66 0.48 0.25-0.78-0.66-0.48h0.82z"/>
+        <path fill="#FFDE00" d="m13 8.6 0.25 0.78h0.82l-0.66 0.48 0.25 0.78L13 10.16l-0.66 0.48 0.25-0.78-0.66-0.48h0.82z"/>
+        <path fill="#FFDE00" d="m11.2 11.4 0.25 0.78h0.82l-0.66 0.48 0.25 0.78-0.66-0.48-0.66 0.48 0.25-0.78-0.66-0.48h0.82z"/>
+    </svg>
+);
